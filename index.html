@@ -3,27 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <title>Kas Dusun Sindon</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b1120">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { width: 100%; height: 100%; overflow: hidden; background-color: #0b1120; }
-    iframe {
-      position: absolute;
-      /* Memotong bagian atas 48px agar banner peringatan Google tersembunyi */
-      top: -48px;
-      left: 0;
-      width: 100%;
-      height: calc(100% + 48px);
-      border: none;
-    }
-  </style>
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html, body {
+            width: 100%;
+            height: 100%;
+            background-color: #0b1120;
+            overflow: hidden;
+        }
+        iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            height: 100dvh;
+            border: none;
+        }
+    </style>
 </head>
 <body>
   <!-- GANTI DENGAN URL EXEC APPS SCRIPT ANDA -->
   <iframe
     src="https://script.google.com/macros/s/AKfycbyqt3VGDBUTLHFK2cWlij8bkpr8rh_zN4N8s13NErKNoPBy2XeEkKvoBhDmYmCAeCAf/exec"
-    allow="camera *; microphone *"
+    allow="camera *; microphone *; clipboard-write; fullscreen"
     allowfullscreen>
   </iframe>
 </body>
